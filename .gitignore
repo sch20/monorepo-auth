@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.db-journal
+.venv/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env files
+.env
+.env.*    # keep example envs
+!.env.example
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Coverage/test outputs
+.coverage
+pytest_cache/
+coverage.xml
